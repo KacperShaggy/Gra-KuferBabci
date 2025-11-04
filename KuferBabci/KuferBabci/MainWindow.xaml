@@ -1,0 +1,17 @@
+﻿<Window x:Class="KuferBabci.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Kufer Babci – Gra Pamięciowa" Height="350" Width="600">
+    <Grid>
+        <TextBlock x:Name="instructionText" Text="Wpisz sekwencję słów!" HorizontalAlignment="Center" VerticalAlignment="Top" FontSize="20" Margin="10"/>
+        <TextBlock x:Name="currentWordText" Text="Tu pojawi się słowo" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="24"/>
+
+        <TextBox x:Name="inputTextBox" HorizontalAlignment="Center" VerticalAlignment="Bottom" Height="30" Width="300" Margin="0,0,0,60"/>
+
+        <Button Content="Losuj słowo" HorizontalAlignment="Center" VerticalAlignment="Bottom" Width="120" Margin="0,0,0,100" Click="OnDrawWordClick"/>
+
+        <Button Content="Sprawdź" HorizontalAlignment="Center" VerticalAlignment="Bottom" Width="120" Margin="0,0,0,40" Click="OnCheckAnswerClick"/>
+
+        <Button Content="Restart" HorizontalAlignment="Center" VerticalAlignment="Bottom" Width="120" Margin="0,0,0,10" Click="OnRestartClick"/>
+    </Grid>
+</Window>

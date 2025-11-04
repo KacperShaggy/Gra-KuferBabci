@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "KuferBabci/1.0.0": {
+        "runtime": {
+          "KuferBabci.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "KuferBabci/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
